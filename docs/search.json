@@ -1,0 +1,366 @@
+[
+  {
+    "objectID": "index.html#todays-plan",
+    "href": "index.html#todays-plan",
+    "title": "Introduction to the science of language",
+    "section": "Today’s plan",
+    "text": "Today’s plan\n\nHow people learn languages (L1 vs L2)\nWhat an “intelligent” tutor needs to know about language\nWhat it needs to know about the learner\nTwo systems: FeedBook and Duolingo\nHow we evaluate them\n\nPenultimate meeting: next week’s final session pulls the course together."
+  },
+  {
+    "objectID": "index.html#what-you-already-bring",
+    "href": "index.html#what-you-already-bring",
+    "title": "Introduction to the science of language",
+    "section": "What you already bring",
+    "text": "What you already bring\n\n\n\nYou know\nToday it becomes\n\n\n\n\nTokenisation, lemmatisation\nPrerequisites for giving feedback\n\n\nPOS tagging, dependency parsing\nDiagnosing a learner’s error\n\n\nWordNet, hypernymy, synsets\nAccepting every right answer\n\n\nTypology, writing systems\nPredicting L1-driven mistakes\n\n\nPhonology\nWhy some sounds resist learning"
+  },
+  {
+    "objectID": "index.html#todays-question",
+    "href": "index.html#todays-question",
+    "title": "Introduction to the science of language",
+    "section": "Today’s question",
+    "text": "Today’s question\n\nWhat does a machine have to know to teach a language, and where does that knowledge break down?\n\n\nThe discussion is a tour of NLP, with one unusual twist: the input is learner language\nLearner text is not the newspaper text our tools were trained on\nKeep asking: which of our tools would survive contact with a learner?"
+  },
+  {
+    "objectID": "index.html#what-does-a-learner-have-to-learn",
+    "href": "index.html#what-does-a-learner-have-to-learn",
+    "title": "Introduction to the science of language",
+    "section": "What does a learner have to learn?",
+    "text": "What does a learner have to learn?\n\nArticulation (or signing), phonology, morphology, syntax, semantics\nThousands of sound/meaning pairs, plus statistics of word sequences\nPragmatics, turn-taking, discourse\nCultural competence\nLiteracy, in different genres\n\nMost of this knowledge is implicit: speakers cannot state the rules."
+  },
+  {
+    "objectID": "index.html#l1-and-l2-what-they-share",
+    "href": "index.html#l1-and-l2-what-they-share",
+    "title": "Introduction to the science of language",
+    "section": "L1 and L2: what they share",
+    "text": "L1 and L2: what they share\n\nComprehension precedes production\nSimple before complex; frequent (mostly) before infrequent\nSimilar “errors”\n\nEnglish [ð] is often realised as [d]\nCross-linguistically, harder sounds tend to be rarer\n\n\nL2 = every language learned after the L1, even the fourth one."
+  },
+  {
+    "objectID": "index.html#shared-errors",
+    "href": "index.html#shared-errors",
+    "title": "Introduction to the science of language",
+    "section": "Shared errors",
+    "text": "Shared errors\n\nOver-regularisation: *I goed\nOver-extension: car for trucks and golf carts\nUnder-extension: car only for road vehicles, not train carriages\n\nThink of WordNet: the learner’s sense inventory for a word differs from the adult’s."
+  },
+  {
+    "objectID": "index.html#under-extension-and-measurement",
+    "href": "index.html#under-extension-and-measurement",
+    "title": "Introduction to the science of language",
+    "section": "Under-extension and measurement",
+    "text": "Under-extension and measurement\n\nOver-extension produces visible errors; under-extension does not\nA learner who uses a word sensibly may still have a different meaning for it\n\nMethodological question: how do you know that someone understands a word the way you do?\nFor us: what is the evidence in the log data, and what does it actually underdetermine?"
+  },
+  {
+    "objectID": "index.html#l1-acquisition-what-is-distinctive",
+    "href": "index.html#l1-acquisition-what-is-distinctive",
+    "title": "Introduction to the science of language",
+    "section": "L1 acquisition: what is distinctive",
+    "text": "L1 acquisition: what is distinctive\n\nSpeech before reading and writing\nConcepts of self, others and events are built at the same time\nMilestones: babbling (~6 months), first words, two-word utterances (~2 years), complex sentences (~3 years)\nLate arrivals, e.g. passives (~9–10 years)\nNo prior language to transfer from"
+  },
+  {
+    "objectID": "index.html#input-and-the-critical-period",
+    "href": "index.html#input-and-the-critical-period",
+    "title": "Introduction to the science of language",
+    "section": "Input and the critical period",
+    "text": "Input and the critical period\n\nChild-directed speech: simple words, repetition, exaggerated pitch, narration, recasting\nEvidence for a critical period comes from tragic cases of deprivation\n\nConfounded by trauma, and unethical to study\n\nDaily hours of input and a strong incentive to succeed"
+  },
+  {
+    "objectID": "index.html#walking-not-piano",
+    "href": "index.html#walking-not-piano",
+    "title": "Introduction to the science of language",
+    "section": "Walking, not piano",
+    "text": "Walking, not piano\n\nLenneberg (1967): L1 is like walking, not like piano playing\nSuccess is near-universal despite wide variation in input and little formal instruction\nHence “acquisition” vs “learning”, and the innateness debate\nWhat exactly would be innate, and how does it interact with input? Contentious.\n\nYou will meet this again whenever someone says a model “learns language like a child”."
+  },
+  {
+    "objectID": "index.html#l2-learning-what-is-distinctive",
+    "href": "index.html#l2-learning-what-is-distinctive",
+    "title": "Introduction to the science of language",
+    "section": "L2 learning: what is distinctive",
+    "text": "L2 learning: what is distinctive\n\nOften reading, writing and speaking together\nThe learner already has world knowledge and the idea that words refer\nVerbs, abstract nouns and grammar are learnable from day one\nInput is varied: conversation, media, signage, textbooks\nStarts at any age; practice and incentive vary enormously\n\n~5 hours a week in class vs immersion with strong need"
+  },
+  {
+    "objectID": "index.html#transfer-help-and-harm",
+    "href": "index.html#transfer-help-and-harm",
+    "title": "Introduction to the science of language",
+    "section": "Transfer: help and harm",
+    "text": "Transfer: help and harm\n\nPositive\n\ncognates (coffee: 咖啡 kāfēi in Chinese / café in French, Spanish and Portuguese);\nSVO order from English to French or Chinese\n\nNegative: SVO carried into Irish, a verb-initial language\nLink to typology: the typological distance between L1 and L2 predicts where errors will occur\nA tutor that knows the L1 can predict errors\n\n\nWhat about L2-to-L2 transfer? Can you give examples?"
+  },
+  {
+    "objectID": "index.html#defining-l2-success",
+    "href": "index.html#defining-l2-success",
+    "title": "Introduction to the science of language",
+    "section": "Defining L2 success",
+    "text": "Defining L2 success\nSuccess is defined by the learner’s priorities:\n\nFunctioning professionally and socially?\nError-free production?\nAccurate translation in both directions?\n\nFew would demand being indistinguishable from an L1 speaker. Which of the three matters most to you?"
+  },
+  {
+    "objectID": "index.html#actfl-and-cefr",
+    "href": "index.html#actfl-and-cefr",
+    "title": "Introduction to the science of language",
+    "section": "ACTFL and CEFR",
+    "text": "ACTFL and CEFR\n\nACTFL: Novice → Intermediate → Advanced → Superior → Distinguished\nCEFR: A1, A2, B1, B2, C1, C2 (Basic, Independent, Proficient)\nBoth are can-do statements: functional, not structural\nA top Advanced Placement score reaches only about Advanced Low\nMany immigrants and lingua-franca learners reach Distinguished\n\nThese scales will later label exercise difficulty."
+  },
+  {
+    "objectID": "index.html#what-predicts-success-input-at-i1",
+    "href": "index.html#what-predicts-success-input-at-i1",
+    "title": "Introduction to the science of language",
+    "section": "What predicts success? Input at i+1",
+    "text": "What predicts success? Input at i+1\n\nKrashen (1982): comprehensible input at i+1, just beyond current level i\nEchoes Vygotsky’s zone of proximal development\nExplains why a summer in Mexico helps a two-year Spanish student more than a beginner\nPredicts the importance of classrooms in early stages\nCritique: too much comprehension, too little production"
+  },
+  {
+    "objectID": "index.html#attitude-motivation-age",
+    "href": "index.html#attitude-motivation-age",
+    "title": "Introduction to the science of language",
+    "section": "Attitude, motivation, age",
+    "text": "Attitude, motivation, age\n\nMotivation, positive attitudes to the language and culture, a growth mindset\nAge is controversial and confounded by practice and incentive\n\nAccents suggest a critical period for articulation\nAdults have better study skills\n\n\nAll of these interact with how much i+1 input the learner seeks out."
+  },
+  {
+    "objectID": "index.html#checkpoint",
+    "href": "index.html#checkpoint",
+    "title": "Introduction to the science of language",
+    "section": "Checkpoint",
+    "text": "Checkpoint\nIn pairs, 3 minutes:\n\nWhich L1 vs L2 difference matters most for software design?\nIf a tutor must pick one success metric, which should it be?\nWhere could “zone of proximal development” become a measurable quantity?"
+  },
+  {
+    "objectID": "index.html#frame-based-call",
+    "href": "index.html#frame-based-call",
+    "title": "Introduction to the science of language",
+    "section": "Frame-based CALL",
+    "text": "Frame-based CALL\n\nNarrow sense of CALL: sequenced exercises plus feedback\nA frame pairs a prompt with instructor-specified answers\nPre-written feedback is canned text\nEverything lives in the string matcher"
+  },
+  {
+    "objectID": "index.html#a-frame-in-practice",
+    "href": "index.html#a-frame-in-practice",
+    "title": "Introduction to the science of language",
+    "section": "A frame in practice",
+    "text": "A frame in practice\n\n\n\n\n\n\n\nMultiple choice\n\n\n\nThe detective lives ___ Baker Street.\n\nat\non\nin\nwith\n\n\n\n\n\n\nFeedback for every distractor, e.g. With cannot be used with streets as locations.\n\n\nOr can it?"
+  },
+  {
+    "objectID": "index.html#why-frames-are-brittle",
+    "href": "index.html#why-frames-are-brittle",
+    "title": "Introduction to the science of language",
+    "section": "Why frames are brittle",
+    "text": "Why frames are brittle\n\nNo representation of language: characters matched against stored strings\nUnexpected input → generic fallback\nNo representation of the learner: same exercises, same order, for everyone\nLaborious: each item needs hand-written answers and feedback"
+  },
+  {
+    "objectID": "index.html#intelligent-call-two-models",
+    "href": "index.html#intelligent-call-two-models",
+    "title": "Introduction to the science of language",
+    "section": "“Intelligent” CALL: two models",
+    "text": "“Intelligent” CALL: two models\n\nA model of language: structure, meaning, general feedback\nA model of the learner: knowledge, progress, traits\n\nPayoff: more exercises, more diverse input handled, feedback that generalises to unexpected input, and customisation.\nThe next two sections follow this split."
+  },
+  {
+    "objectID": "index.html#architecture-of-an-intelligent-call-system",
+    "href": "index.html#architecture-of-an-intelligent-call-system",
+    "title": "Introduction to the science of language",
+    "section": "Architecture of an intelligent CALL system",
+    "text": "Architecture of an intelligent CALL system\n\nflowchart LR\n  A[Learner answer] --&gt; B[Tokenise]\n  B --&gt; C[POS-tag and lemmatise]\n  C --&gt; D[Dependency parse]\n  D --&gt; E{Compare with&lt;br/&gt;language model&lt;br/&gt;and exercise key}\n  E --&gt; F[General or&lt;br/&gt;specific feedback]\n  E --&gt; G[(Learner model)]\n  G --&gt; H[Choose next exercise]\n\n\n\n\nflowchart LR\n  A[Learner answer] --&gt; B[Tokenise]\n  B --&gt; C[POS-tag and lemmatise]\n  C --&gt; D[Dependency parse]\n  D --&gt; E{Compare with&lt;br/&gt;language model&lt;br/&gt;and exercise key}\n  E --&gt; F[General or&lt;br/&gt;specific feedback]\n  E --&gt; G[(Learner model)]\n  G --&gt; H[Choose next exercise]\n\n\n\n\n\n\nEvery box is a tool from this course; the learner model is new."
+  },
+  {
+    "objectID": "index.html#parts-of-speech-three-kinds-of-evidence",
+    "href": "index.html#parts-of-speech-three-kinds-of-evidence",
+    "title": "Introduction to the science of language",
+    "section": "Parts of speech: three kinds of evidence",
+    "text": "Parts of speech: three kinds of evidence\n\nDistribution: the slot a word occupies (Maya gave him ___ ball)\nLexicon: dictionary lookup (claustrophobic: adjective only)\nMorphology: suffixes (brachiated → probably past-tense verb)\n\nTaggers use n-gram statistics over tag sequences, a lexicon, and suffix rules as a fallback; the last resort is “noun”."
+  },
+  {
+    "objectID": "index.html#argument-structure-and-feedback",
+    "href": "index.html#argument-structure-and-feedback",
+    "title": "Introduction to the science of language",
+    "section": "Argument structure and feedback",
+    "text": "Argument structure and feedback\n\n\n\n\n\n\n\nSample task\n\n\nMaya went to the store to _____________ flowers for Juan.\n\nfill in the blank: buy, shop\nwho is going shopping?: Maya, Juan\n\n\n\n\n\n\nbuy requires an object; shop forbids one; eat is optional\nStore each verb’s argument structure and diagnose from a dependency parse\nFeedback is reusable across swim, run, laugh, sleep\nWhy I ate but not *I devoured*? An open lexical-semantic question: the implicit-object alternation."
+  },
+  {
+    "objectID": "index.html#general-vs-exercise-specific-feedback",
+    "href": "index.html#general-vs-exercise-specific-feedback",
+    "title": "Introduction to the science of language",
+    "section": "General vs exercise-specific feedback",
+    "text": "General vs exercise-specific feedback\n\nGeneral: “‘Shop’ is intransitive”, “your sentence is missing a verb”\nSpecific: “Maya, not Juan, went to the store” (a fact of one exercise)\n\nDesign principle: write questions so that feedback is general and reusable.\nA good test for your own projects: how much of your feedback survives to a new exercise?"
+  },
+  {
+    "objectID": "index.html#gold-standards-and-the-resource-gap",
+    "href": "index.html#gold-standards-and-the-resource-gap",
+    "title": "Introduction to the science of language",
+    "section": "Gold standards and the resource gap",
+    "text": "Gold standards and the resource gap\n\nTaggers need gold-standard annotation: heavy manual effort\nSuch corpora exist for under ten per cent of roughly six thousand languages\nNavajo is a lower-resourced example: CALL tools are harder to build\nSame bottleneck as for supervised learning in general"
+  },
+  {
+    "objectID": "index.html#interlanguage-breaks-the-tagger",
+    "href": "index.html#interlanguage-breaks-the-tagger",
+    "title": "Introduction to the science of language",
+    "section": "Interlanguage breaks the tagger",
+    "text": "Interlanguage breaks the tagger\n\nLearners produce an interlanguage: nascent L2 plus L1 influence\nto be choiced for a job: verbal slot, verbal -ed, but a noun/adjective stem\nRED helped him during he was in the prison: a preposition in a conjunction slot\n\nThe three kinds of evidence conflict. A tagger must weigh them rather than assume they agree."
+  },
+  {
+    "objectID": "index.html#tokenisation-is-not-just-spaces",
+    "href": "index.html#tokenisation-is-not-just-spaces",
+    "title": "Introduction to the science of language",
+    "section": "Tokenisation is not just spaces",
+    "text": "Tokenisation is not just spaces\n‘Bracketing paradoxes’\n\n(1) \n\na. \nI got my car fixed yesterday.\n\n\n\nb. \nI got my flu shot yesterday.\n\n\n\nc. \nI got my jacket yesterday.\n\n\n\n\nUpshot:\n\nflu shot: a space, but one noun (cf. German Grippeimpfung)\nin spite of, insofar as: multiword units\nI’m, gonna, dunno: no space, several words\nContracted and spaced forms should not be treated radically differently downstream\n\nLearner spelling and spacing add noise on top."
+  },
+  {
+    "objectID": "index.html#tokenisation-in-code",
+    "href": "index.html#tokenisation-in-code",
+    "title": "Introduction to the science of language",
+    "section": "Tokenisation in code",
+    "text": "Tokenisation in code\n\nfrom nltk.tokenize import word_tokenize\nword_tokenize(\"I'm gonna get my flu shot, dunno.\")\n# ['I', \"'m\", 'gon', 'na', 'get', 'my', 'flu', 'shot', ',', 'dunno', '.']\n\n['I', \"'m\", 'gon', 'na', 'get', 'my', 'flu', 'shot', ',', 'dunno', '.']\n\n\n\nContractions are split, but flu shot is two tokens and dunno stays one\nA CALL system needs multiword and contraction handling on top"
+  },
+  {
+    "objectID": "index.html#chinese-covering-and-overlapping-ambiguity",
+    "href": "index.html#chinese-covering-and-overlapping-ambiguity",
+    "title": "Introduction to the science of language",
+    "section": "Chinese: covering and overlapping ambiguity",
+    "text": "Chinese: covering and overlapping ambiguity\n\nCovering: 要害 yàohài ‘vitals’ vs 要 / 害 yào hài ‘will hurt’\nOverlapping (Lu 2007):\n\n布什 在 谈话 中 指出      ✔  'Bush pointed out in his talk'\n布什 在 谈话 中指 出      ✘  'middle-finger out'\nSame string, different segmentations; only context decides."
+  },
+  {
+    "objectID": "index.html#dependency-parsing-for-feedback",
+    "href": "index.html#dependency-parsing-for-feedback",
+    "title": "Introduction to the science of language",
+    "section": "Dependency parsing for feedback",
+    "text": "Dependency parsing for feedback\n\nAgreement: *la casa rojo → roja (rojo is a real word; only the parse reveals the error)\nInflection: *Holly swim vs Holly swims\nCase: *Me love pizza (nominative I vs accusative me)\nValency: *Maya shopped flowers; *Maya bought\n\nrequires lemmatisation first: shopped → shop"
+  },
+  {
+    "objectID": "index.html#from-parse-to-feedback",
+    "href": "index.html#from-parse-to-feedback",
+    "title": "Introduction to the science of language",
+    "section": "From parse to feedback",
+    "text": "From parse to feedback\n\ndigraph G {\n  rankdir=TB; node [shape=plaintext, fontsize=22]; edge [fontsize=18];\n  shopped -&gt; Maya [label=\"nsubj\"];\n  shopped -&gt; flowers [label=\"obj\", color=red, fontcolor=red];\n  shopped -&gt; Juan [label=\"obl\"];\n}\n\n\n\n\n\n\nG\n\n\n\nshopped\nshopped\n\n\n\nMaya\nMaya\n\n\n\nshopped-&gt;Maya\n\n\nnsubj\n\n\n\nflowers\nflowers\n\n\n\nshopped-&gt;flowers\n\n\nobj\n\n\n\nJuan\nJuan\n\n\n\nshopped-&gt;Juan\n\n\nobl\n\n\n\n\n\n\n\n\n\nLexicon: shop is intransitive, but the parse gives it an obj\nFeedback: “‘Shop’ cannot combine with a direct object. Please try again.”"
+  },
+  {
+    "objectID": "index.html#flexibility-phrasal-verbs-and-free-word-order",
+    "href": "index.html#flexibility-phrasal-verbs-and-free-word-order",
+    "title": "Introduction to the science of language",
+    "section": "Flexibility: phrasal verbs and free word order",
+    "text": "Flexibility: phrasal verbs and free word order\nSometimes multiple possible answers can be correct.\n\n(2) \n\na. \nДевочка читает книгу.\n\n\n\nb. \nКнигу девочка читает.\n\n\n\nc. \nДевочка книгу читает.\n\n\n\nd. \nКнигу читает девочка.\n\n\n\n\n\nEnglish is rigid SVO; Latin and Russian are not\nA tutor must encode what is rigid and what is free, per language\n\n\n(3) \nturn down the radio / turn the radio down / *down turn the radio"
+  },
+  {
+    "objectID": "index.html#given-before-new",
+    "href": "index.html#given-before-new",
+    "title": "Introduction to the science of language",
+    "section": "Given before new",
+    "text": "Given before new\n\nClark & Clark (1977): old information early, new information late\nAll three Russian orders above are grammatical; context picks one\nImplementing the constraint needs a discourse representation, beyond the sentence\n\nThis is information structure (topic and focus), and parsers rarely model it."
+  },
+  {
+    "objectID": "index.html#meaning-named-entities-and-wordnet",
+    "href": "index.html#meaning-named-entities-and-wordnet",
+    "title": "Introduction to the science of language",
+    "section": "Meaning: named entities and WordNet",
+    "text": "Meaning: named entities and WordNet\n\nDates: November 6 / the sixth / 6/11 / 11.6 / 6 November; NER treats them as synonyms\nDeictic tomorrow needs context\n\n\n\n\n\n\n\n\nExample\n\n\n\nJohn works in New York City, but his family lives in Boston. At the weekend, he drives home. Fortunately, John has a new ___:\n\n\n\n\n\n\n\nCandidate correct answers\n\nobvious: car, automobile, pick-up, ute, camper (van), SUV (hyponyms of car),\nless obvious: podcast or audiobook (to listen to underway)\n\nAccept any vehicle term via WordNet hypernyms, or via learned embeddings\n\nWhich of the two do you trust for a grading decision, and why?"
+  },
+  {
+    "objectID": "index.html#accepting-any-vehicle-wordnet-in-code",
+    "href": "index.html#accepting-any-vehicle-wordnet-in-code",
+    "title": "Introduction to the science of language",
+    "section": "Accepting any vehicle: WordNet in code",
+    "text": "Accepting any vehicle: WordNet in code\n\nfrom nltk.corpus import wordnet as wn\nvehicle = wn.synset('vehicle.n.01')\ndef is_vehicle(w):\n    return any(vehicle in path for s in wn.synsets(w, 'n')\n               for path in s.hypernym_paths())\n[(w, is_vehicle(w)) for w in ['car', 'suv', 'helicopter', 'audiobook', 'pizza']]\n\n[('car', True),\n ('suv', True),\n ('helicopter', True),\n ('audiobook', False),\n ('pizza', False)]\n\n\n\nPolysemy matters: any sense of the word may match, so bank needs context\nVerify the output, and decide whether helicopter or audiobook should be accepted"
+  },
+  {
+    "objectID": "index.html#generating-exercises-and-distractors",
+    "href": "index.html#generating-exercises-and-distractors",
+    "title": "Introduction to the science of language",
+    "section": "Generating exercises and distractors",
+    "text": "Generating exercises and distractors\n\nSwap NPs for other animates; swap objects within a food vocabulary\nDistractors: same POS as the target\nA language model ensures distractors give a markedly less probable sentence (pizza vs phone)\nGenerative LMs can also give feedback, with strong results for well-resourced languages\n\nFallback for low-resource languages: handwritten exercises."
+  },
+  {
+    "objectID": "index.html#types-of-call-exercises",
+    "href": "index.html#types-of-call-exercises",
+    "title": "Introduction to the science of language",
+    "section": "Types of CALL exercises",
+    "text": "Types of CALL exercises\n\nMatch words to images or translations\nFill-in-the-blank (multiple choice or free text); inflect a lemma\nChoose the best conversational reply\nComprehension (true/false, multiple choice)\nDictation, pronunciation (graded via speech-to-text), translation\nCorrect-the-error, open-ended free text or speech\n\nFor each: how is an answer recognised, what feedback is possible, how hard is it to write, grade and answer?"
+  },
+  {
+    "objectID": "index.html#linear-branching-and-adaptive",
+    "href": "index.html#linear-branching-and-adaptive",
+    "title": "Introduction to the science of language",
+    "section": "Linear, branching and adaptive",
+    "text": "Linear, branching and adaptive\n\nLinear: same items, same order; the advanced get bored, the struggling get overwhelmed\nBranching: right → harder, wrong → easier plus feedback\nComputer-adaptive testing (e.g. GRE): fewer questions for the same accuracy\nDifficulty labels: ACTFL/CEFR level, curriculum unit, or proportion of learners answering correctly\n\nCan be statistically modelled within item response theory/latent response theory."
+  },
+  {
+    "objectID": "index.html#why-adaptive-testing-needs-a-difficulty-scale",
+    "href": "index.html#why-adaptive-testing-needs-a-difficulty-scale",
+    "title": "Introduction to the science of language",
+    "section": "Why Adaptive Testing Needs a Difficulty Scale",
+    "text": "Why Adaptive Testing Needs a Difficulty Scale\nAdaptive testing = selecting items based on the testee’s estimated ability\nWithout a calibrated difficulty scale, item selection is arbitrary\n\n\nThe core loop:\n\nEstimate ability\nSelect item with difficulty near ability\nUpdate ability from response\nRepeat\n\nStep 2 requires items placed on a common metric with ability\n\nWhat a difficulty scale provides:\n\nItems and persons on the same latent continuum\nEnables targeting (item difficulty ≈ ability)\nSupports measurement precision\nMakes cross-form comparability possible\n\n\n\nWithout it: no principled basis for choosing the “next” item → no efficiency gain, no valid ability estimate"
+  },
+  {
+    "objectID": "index.html#learner-models",
+    "href": "index.html#learner-models",
+    "title": "Introduction to the science of language",
+    "section": "Learner models",
+    "text": "Learner models\n\nStable: L1, motivation, device, preferred style\nDynamic: right and wrong answers, minutes and days of use, known structures\nL1 drives errors: Chinese and Czech have no articles; German does\nPrioritise feedback: do not bury the learner in corrections\nL1 also gives strengths (cognates)"
+  },
+  {
+    "objectID": "index.html#what-can-we-infer-from-answers",
+    "href": "index.html#what-can-we-infer-from-answers",
+    "title": "Introduction to the science of language",
+    "section": "What can we infer from answers?",
+    "text": "What can we infer from answers?\nSometimes very hard to say\n\nIs a wrong answer a typo or a gap?\nConstruct under-representation: a lucky multiple-choice guess is not mastery\nLifting: “I like many places I’ve visited” copies the question; no evidence of relative clauses\nItems must be labelled for the structures they test\nTarget: exercises with ~80% chance of success\n\nBayesian and deep knowledge tracing are the ML formulations of this problem."
+  },
+  {
+    "objectID": "index.html#feedbook",
+    "href": "index.html#feedbook",
+    "title": "Introduction to the science of language",
+    "section": "FeedBook",
+    "text": "FeedBook\n\nTübingen; augments a seventh-grade English textbook in Germany\nFocus on form: for *expensiver, the hint states the general rule (three or more syllables → more)\nFocus on meaning: for “James was a student”, it highlights the passage\nHints, not solutions; supplements the teacher and acts as a learning management system"
+  },
+  {
+    "objectID": "index.html#duolingo-design-and-spaced-repetition",
+    "href": "index.html#duolingo-design-and-spaced-repetition",
+    "title": "Introduction to the science of language",
+    "section": "Duolingo: design and spaced repetition",
+    "text": "Duolingo: design and spaced repetition\n\nFive-minute lessons, ~17 questions, repeated until all are correct\nComprehension before production; sentences hand-built and tagged by topic, grammar, vocabulary and difficulty\nSpaced repetition (Ebbinghaus): review before forgetting\nGamification: streaks, leaderboards, notifications\nFreemium; optimised for retention as well as learning"
+  },
+  {
+    "objectID": "index.html#spaced-repetition-the-forgetting-curve",
+    "href": "index.html#spaced-repetition-the-forgetting-curve",
+    "title": "Introduction to the science of language",
+    "section": "Spaced repetition: the forgetting curve",
+    "text": "Spaced repetition: the forgetting curve\n\nRetention declines, and each review flattens the curve."
+  },
+  {
+    "objectID": "index.html#half-life-regression",
+    "href": "index.html#half-life-regression",
+    "title": "Introduction to the science of language",
+    "section": "Half-life regression",
+    "text": "Half-life regression\nSettles & Meeder (2016), Duolingo: predict recall from the lag \\(\\Delta\\) since the last practice and a word-specific half-life \\(h\\)\n\\[p = 2^{-\\Delta/h}, \\qquad h = 2^{\\Theta \\cdot \\mathbf{x}}\\]\ndef p_recall(lag_days, half_life_days):\n    return 2 ** (-lag_days / half_life_days)\np_recall(1, 1), p_recall(1, 4)   # (0.5, 0.84...)\n\n\\(\\mathbf{x}\\): practice history and lexeme features; \\(\\Theta\\): learned weights\nReported: 45%+ lower error than baselines, and +12% daily engagement in a user study"
+  },
+  {
+    "objectID": "index.html#evaluating-call",
+    "href": "index.html#evaluating-call",
+    "title": "Introduction to the science of language",
+    "section": "Evaluating CALL",
+    "text": "Evaluating CALL\n\nStrengths: scale, immediacy, logged data, authentic media\nWeaknesses: unexpected input, free production, no real social interaction\nA/B tests: random assignment, one outcome metric, between-subjects\nRandomised field trials: the same logic for classrooms, in academic research\nDuolingo critics: low ceiling (Low Intermediate), completion far below 1%\n\nRandomisation controls for confounds such as starting level and socio-economic status."
+  },
+  {
+    "objectID": "index.html#discussion-questions",
+    "href": "index.html#discussion-questions",
+    "title": "Introduction to the science of language",
+    "section": "Discussion questions",
+    "text": "Discussion questions\n\nDialog systems allow free conversation but do not grade; how would you integrate them with structured CALL?\nAs machine translation improves, is there less incentive to learn a language?\nSupplement or threat to teachers: Duolingo, or a generative tutor?\nDesign an A/B test for a push notification. What is your outcome variable?\nExercise 5 from (Glass et al. 2024: ch. 3): write a multiple-choice item with plausible distractors for a hard English construction."
+  },
+  {
+    "objectID": "index.html#take-aways-and-next-meeting",
+    "href": "index.html#take-aways-and-next-meeting",
+    "title": "Introduction to the science of language",
+    "section": "Take-aways and next meeting",
+    "text": "Take-aways and next meeting\n\nIntelligent CALL = a model of language + a model of the learner\nAlmost every tool from this course reappears: tokenisation, tagging, parsing, WordNet, LMs, typology\nLearner language breaks assumptions built into those tools\nGeneral feedback beats item-specific feedback\nHuman and machine teaching are complementary, and this is an open question"
+  },
+  {
+    "objectID": "index.html#sources-for-the-visuals-and-further-reading",
+    "href": "index.html#sources-for-the-visuals-and-further-reading",
+    "title": "Introduction to the science of language",
+    "section": "Sources for the visuals and further reading",
+    "text": "Sources for the visuals and further reading\n\nMurre & Dros (2015), replication of Ebbinghaus, PLOS ONE 10(7): e0120644"
+  },
+  {
+    "objectID": "index.html#references",
+    "href": "index.html#references",
+    "title": "Introduction to the science of language",
+    "section": "References",
+    "text": "References\n\n\n\n\n\n\n\n\nClark, Herbert H. & Eve V. Clark. 1977. Psychology and language: An introduction to psycholinguistics. New York: Harcourt Brace Jovanovich.\n\n\nGlass, Lelia, Markus Dickinson, Chris Brew & Detmar Meurers. 2024. Language and computers. Language Science Press. doi:10.5281/zenodo.12730906.\n\n\nSettles, Burr & Brendan Meeder. 2016. A trainable spaced repetition model for language learning. Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 1848–1858. Berlin, Germany: Association for Computational Linguistics. doi:10.18653/v1/P16-1174."
+  },
+  {
+    "objectID": "index.html#meaning-named-entity-recognition-and-wordnet",
+    "href": "index.html#meaning-named-entity-recognition-and-wordnet",
+    "title": "Introduction to the science of language",
+    "section": "Meaning: Named Entity Recognition and WordNet",
+    "text": "Meaning: Named Entity Recognition and WordNet\n\nDates: November 6 / the sixth / 6/11 / 11.6 / 6 November; NER treats them as synonyms\nDeictic tomorrow needs context\n\n\n\n\n\n\n\n\nExample\n\n\n\nJohn works in New York City, but his family lives in Boston. At the weekend, he drives home. Fortunately, John has a new ___:\n\n\n\n\n\n\n\nCandidate correct answers\n\nobvious: car, automobile, pick-up, ute, camper (van), SUV (hyponyms of car),\nless obvious: podcast or audiobook (to listen to underway)\n\nAccept any vehicle term via WordNet hypernyms, or via learned embeddings\n\nWhich of the two do you trust for a grading decision, and why?"
+  }
+]
