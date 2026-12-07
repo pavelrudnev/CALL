@@ -1053,11 +1053,11 @@ Pavel Rudnev <a href="https://orcid.org/0000-0001-8554-0943" class="quarto-title
 </section>
 <section id="tokenisation-in-code" class="slide level2">
 <h2>Tokenisation in code</h2>
-<div id="d6ec21d2" class="cell" data-execution_count="1">
+<div id="23bccbfb" class="cell" data-execution_count="1">
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a></a><span class="im">from</span> nltk.tokenize <span class="im">import</span> word_tokenize</span>
 <span id="cb2-2"><a></a>word_tokenize(<span class="st">"I'm gonna get my flu shot, dunno."</span>)</span>
 <span id="cb2-3"><a></a><span class="co"># ['I', "'m", 'gon', 'na', 'get', 'my', 'flu', 'shot', ',', 'dunno', '.']</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-display" data-execution_count="11">
+<div class="cell-output cell-output-display" data-execution_count="1">
 <pre><code>['I', "'m", 'gon', 'na', 'get', 'my', 'flu', 'shot', ',', 'dunno', '.']</code></pre>
 </div>
 </div>
@@ -1241,14 +1241,14 @@ Pavel Rudnev <a href="https://orcid.org/0000-0001-8554-0943" class="quarto-title
 </section>
 <section id="accepting-any-vehicle-wordnet-in-code" class="slide level2">
 <h2>Accepting any vehicle: WordNet in code</h2>
-<div id="a6896454" class="cell" data-execution_count="2">
+<div id="39708ec5" class="cell" data-execution_count="2">
 <div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a></a><span class="im">from</span> nltk.corpus <span class="im">import</span> wordnet <span class="im">as</span> wn</span>
 <span id="cb6-2"><a></a>vehicle <span class="op">=</span> wn.synset(<span class="st">'vehicle.n.01'</span>)</span>
 <span id="cb6-3"><a></a><span class="kw">def</span> is_vehicle(w):</span>
 <span id="cb6-4"><a></a>    <span class="cf">return</span> <span class="bu">any</span>(vehicle <span class="kw">in</span> path <span class="cf">for</span> s <span class="kw">in</span> wn.synsets(w, <span class="st">'n'</span>)</span>
 <span id="cb6-5"><a></a>               <span class="cf">for</span> path <span class="kw">in</span> s.hypernym_paths())</span>
 <span id="cb6-6"><a></a>[(w, is_vehicle(w)) <span class="cf">for</span> w <span class="kw">in</span> [<span class="st">'car'</span>, <span class="st">'suv'</span>, <span class="st">'helicopter'</span>, <span class="st">'audiobook'</span>, <span class="st">'pizza'</span>]]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-display" data-execution_count="12">
+<div class="cell-output cell-output-display" data-execution_count="2">
 <pre><code>[('car', True),
  ('suv', True),
  ('helicopter', True),
@@ -1409,7 +1409,6 @@ Pavel Rudnev <a href="https://orcid.org/0000-0001-8554-0943" class="quarto-title
 <li><strong>Dialog systems</strong> allow free conversation but do not grade; how would you integrate them with structured CALL?</li>
 <li>As machine translation improves, is there less incentive to learn a language?</li>
 <li>Supplement or threat to teachers: Duolingo, or a generative tutor?</li>
-<li>Design an A/B test for a push notification. What is your outcome variable?</li>
 <li>Exercise 5 from <span class="citation" data-cites="Glass:2024">(<a href="#/references" role="doc-biblioref" onclick="">Glass et al. 2024</a>: ch.&nbsp;3)</span>: write a multiple-choice item with plausible distractors for a hard English construction.</li>
 </ol>
 </section>
